@@ -1,0 +1,144 @@
+.icons {
+	color: white;
+	font-size: 20px;
+	cursor: pointer;
+	transition: transform 0.2s ease;
+}
+
+.icons:hover {
+	transform: translateY(-2px);
+}
+
+footer {
+	width: 100%;
+	background-color: #3e257a;
+	color: white;
+
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 48px;
+
+	padding: 40px 60px;
+	box-sizing: border-box;
+}
+
+footer section {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+footer h4,
+footer h5,
+footer p {
+	margin: 0;
+}
+
+footer h4 {
+	font-size: 24px;
+	font-family: "League Spartan", sans-serif;
+	margin-bottom: 12px;
+}
+
+footer h5 {
+	font-family: "League Spartan", sans-serif;
+	font-size: 15px;
+	margin-bottom: 14px;
+}
+
+footer p {
+	font-family: "Roboto", sans-serif;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #ddd6f5;
+	margin-bottom: 18px;
+	text-align: left;
+}
+
+h4 .XP {
+	color: #8b70f8;
+}
+
+footer ul {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+
+	margin: 0;
+	padding: 0;
+}
+
+footer li {
+	list-style: none;
+	font-family: "League Spartan", sans-serif;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+footer a {
+	color: #ddd6f5;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+footer a:hover {
+	color: white;
+}
+
+.footerIcons {
+	display: flex;
+	flex-direction: row;
+	gap: 14px;
+	align-items: center;
+}
+
+.main {
+	min-width: 190px;
+}
+
+.logo {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.logo span {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	width: 70px;
+	height: 70px;
+
+	border-radius: 50%;
+	background-color: #8b70f8;
+
+	font-family: "League Spartan", sans-serif;
+	font-weight: 700;
+	font-size: 28px;
+	color: white;
+}
+
+@media (max-width: 900px) {
+	footer {
+		flex-wrap: wrap;
+		gap: 32px;
+		padding: 32px;
+	}
+
+	footer section {
+		min-width: 140px;
+	}
+}
+
+@media (max-width: 600px) {
+	footer {
+		flex-direction: column;
+		padding: 28px 24px;
+	}
+
+	.logo {
+		align-self: flex-start;
+	}
+}

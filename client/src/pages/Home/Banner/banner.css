@@ -1,0 +1,122 @@
+.banner {
+	height: 15;
+	border-radius: 15px;
+	background-color: #f3f3f3f5;
+	padding: 16px 32px;
+	display: flex;
+	width: 80%;
+}
+
+.bannerText {
+	height: 100%;
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.banner h2 {
+	display: block;
+	text-align: start;
+	font-family: "League Spartan", sans-serif;
+	font-weight: 700;
+	font-size: 32px;
+	padding-inline-start: 32px;
+}
+
+h2 span {
+	color: #5d3fd3;
+}
+
+.banner p {
+	font-family: "Roboto", sans-serif;
+	font-weight: 500;
+	font-size: 20px;
+}
+
+.bannerBtn {
+	font-family: "Roboto", sans-serif;
+	font-weight: 700;
+	color: white;
+	background-color: #5d3fd3;
+	border-radius: 7px;
+	padding: 8px 10px;
+	border: none;
+	cursor: pointer;
+	font-size: 14px;
+	width: fit-content;
+}
+
+.bannerHeadingContainer {
+	/* border: red solid 1px; */
+	width: 100%;
+}
+
+.bannerTextBlockContainer {
+	width: 70%;
+	display: flex;
+	justify-content: flex-start;
+}
+
+.bannerButtonContainer {
+	width: 40%;
+	padding: 18px;
+	display: flex;
+	justify-content: flex-end;
+}
+
+.bannerImages {
+	width: 50%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.images {
+	position: relative;
+	width: 100%;
+	max-width: 500px;
+	height: 300px;
+}
+
+.images img {
+	position: absolute;
+	display: block;
+	object-fit: cover;
+	border-radius: 16px;
+	border: white solid 3px;
+	box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.notebook {
+	width: 62%;
+	height: 62%;
+	left: 0;
+	top: 55px;
+	z-index: 1;
+}
+
+.oldTrafford {
+	width: 34%;
+	height: 38%;
+	right: 4%;
+	top: 0;
+	z-index: 3;
+}
+
+.footballNet {
+	width: 28%;
+	height: 40%;
+	left: 38%;
+	bottom: 0;
+	z-index: 4;
+}
+
+.codingImage {
+	width: 42%;
+	height: 44%;
+	right: 0;
+	bottom: 25px;
+	z-index: 2;
+}

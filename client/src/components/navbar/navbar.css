@@ -1,0 +1,46 @@
+nav ul {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 50px;
+}
+
+nav li {
+	text-decoration: none;
+	list-style: none;
+	color: rgb(52, 52, 52);
+	font-family: "League Spartan", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 700;
+	font-size: 18px;
+}
+
+a {
+	text-decoration: none;
+}
+
+nav {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.nav {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+	box-sizing: border-box;
+	display: flex;
+	width: 80%;
+}
+
+h1 {
+	color: #545454;
+	font-family: "League Spartan", sans-serif;
+	font-optical-sizing: auto;
+	margin-inline-end: auto;
+}
+
+h1 span {
+	color: #5d3fd3;
+}
