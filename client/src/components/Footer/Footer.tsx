@@ -1,3 +1,4 @@
+/** biome-ignore-all lint/a11y/useValidAnchor: <explanation> */
 import "./footer.css";
 import { FaFacebook, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";

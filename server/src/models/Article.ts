@@ -18,21 +18,27 @@ const ArticleSchema = new Schema<ArticleType>(
 			unique: true,
 		},
 
+		// Short summary of the article/ also a preview type thing
 		excerpt: String,
 
+		// draft will be used so i can see it live before publishing it.
+		// Front end needs logic here to only display if its published
 		status: {
 			type: String,
 			enum: ["draft", "published"],
 			default: "draft",
 		},
 
+		// Main article image
 		coverImage: {
 			url: String,
 			alt: String,
 		},
 
+		// Labels
 		tags: [String],
 
+		// This is the main content of the article. Allows me to make every article unique in terms of presentation
 		content: [
 			{
 				type: {
