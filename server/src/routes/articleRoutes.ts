@@ -4,12 +4,16 @@ import {
 	deleteArticleById,
 	getAllArticles,
 	getArticleBySlug,
+	getRecentArticles,
 	updateArticleById,
 } from "../controllers/articleController.js";
 
 const articleRouter = express.Router();
 
 articleRouter.get("/", getAllArticles);
+
+//fetch recent articles
+articleRouter.get("/recent", getRecentArticles);
 
 // get one by slug
 articleRouter.get("/:slug", getArticleBySlug);

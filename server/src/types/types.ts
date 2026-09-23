@@ -25,6 +25,7 @@ export interface ArticleContentType {
 
 export interface ArticleType {
 	title: string;
+	genre: string;
 	author?: string | null;
 	slug: string;
 	excerpt?: string | null;

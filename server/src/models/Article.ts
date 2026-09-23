@@ -18,6 +18,10 @@ const ArticleSchema = new Schema<ArticleType>(
 			unique: true,
 		},
 
+		genre: {
+			type: String,
+		},
+
 		// Short summary of the article/ also a preview type thing
 		excerpt: String,
 

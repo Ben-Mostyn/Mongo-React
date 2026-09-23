@@ -1,8 +1,9 @@
 import { useQuery } from "@tanstack/react-query";
 import Button from "../Button/Button";
 import "./recentArticles.css";
-import { fetchArticles } from "./recentArticlesUtils/fetchRecentArticles";
+import { useEffect } from "react";
 import { recentArticlesMap } from "./RecentArticlesMap";
+import { fetchArticles } from "./recentArticlesUtils/fetchRecentArticles";
 
 const RecentArticles = () => {
 	const handleReadMore = () => {
@@ -14,6 +15,9 @@ const RecentArticles = () => {
 		queryFn: fetchArticles,
 	});
 
+	useEffect(() => {
+		console.log(data);
+	}, [data]);
 	if (isLoading) {
 		return <p>Loading content</p>;
 	}
