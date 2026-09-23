@@ -4,7 +4,7 @@ export const connectDB = async () => {
 	const mongoUri: string = process.env.MONGO_URI || "";
 	try {
 		if (!mongoUri || mongoUri === "") {
-			console.log("Mongo Uri not fetched from env", mongoUri);
+			console.log("Mongo Uri not fetched from env");
 			process.exit(1);
 		}
 

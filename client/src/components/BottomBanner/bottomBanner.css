@@ -1,28 +1,33 @@
 .bottomBanner {
+	width: 100%;
+	box-sizing: border-box;
+
 	display: flex;
-	width: 80%;
-	background-color: #ece9f9;
-	margin-bottom: 32px;
 	align-items: center;
-	height: 100px;
+	gap: 32px;
+
+	background-color: #ece9f9;
+
+	padding: 22px 32px;
+	margin-bottom: 32px;
+
+	min-height: 110px;
 }
 
 .logoContainer {
-	width: 20%;
 	display: flex;
-	align-items: flex-start;
+	align-items: center;
 }
 
 .bottomBannerLogo {
-	margin-inline-start: 50px;
+	margin: 0;
 	color: #5d3fd3;
 }
 
 .bottomBannerText {
-	margin-inline-end: auto;
-	width: 30%;
+	margin-right: auto;
+	text-align: left;
 }
-
 .bottomBannerText h4 {
 	font-size: 24px;
 	margin: 0;
@@ -37,13 +42,9 @@
 }
 
 .bottomBannerInput {
-	height: 100%;
-	width: 50%;
 	display: flex;
-	flex-direction: row;
-	justify-content: space-evenly;
 	align-items: center;
-	/* gap: 60px; */
+	gap: 12px;
 }
 
 .bottomBannerInput input {
@@ -63,4 +64,47 @@
 
 .arrowIcon {
 	color: #5d3fd3;
+}
+
+@media (max-width: 900px) {
+	.bottomBanner {
+		flex-wrap: wrap;
+		gap: 20px;
+	}
+
+	.bottomBannerText {
+		margin-right: 0;
+		flex: 1;
+	}
+
+	.bottomBannerInput {
+		width: 100%;
+	}
+}
+
+@media (max-width: 600px) {
+	.bottomBanner {
+		flex-direction: column;
+		align-items: flex-start;
+		padding: 20px;
+	}
+
+	.bottomBannerInput {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.bottomBannerInput input,
+	.subscribeBtn {
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.bottomBannerInput input {
+		height: 36px;
+	}
+
+	.subscribeBtn {
+		height: 36px;
+	}
 }

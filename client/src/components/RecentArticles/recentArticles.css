@@ -1,8 +1,8 @@
 .recentArticlesContainer {
-	width: 80%;
-	margin: 0 auto;
-	padding: 16px 32px;
+	width: 100%;
 	box-sizing: border-box;
+
+	padding: 40px 0 24px;
 
 	display: flex;
 	flex-direction: column;
@@ -121,14 +121,29 @@
 	border-radius: 10px;
 }
 
-@media (max-width: 768px) {
-	.recentArticlesContainer {
-		width: 100%;
-		padding: 16px;
+@media (max-width: 900px) {
+	.recentArticles {
+		justify-content: flex-start;
+		gap: 20px;
 	}
 
 	.article {
-		flex-basis: 220px;
+		flex: 0 0 240px;
+	}
+}
+
+@media (max-width: 600px) {
+	.recentArticlesContainer {
+		padding: 32px 0 20px;
+	}
+
+	.recentArticlesHeader {
+		align-items: flex-start;
+		gap: 12px;
+	}
+
+	.article {
+		flex: 0 0 220px;
 	}
 
 	.article img {
