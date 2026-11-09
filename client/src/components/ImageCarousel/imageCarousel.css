@@ -1,0 +1,23 @@
+.imageCarousel {
+	width: 100%;
+	max-width: 800px;
+	margin: 2rem auto;
+}
+
+.imageCarousel img {
+	width: 100%;
+	display: block;
+	border-radius: 12px;
+	object-fit: cover;
+}
+
+.carouselControls {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 0.75rem;
+}
+
+.carouselControls button {
+	cursor: pointer;
+}

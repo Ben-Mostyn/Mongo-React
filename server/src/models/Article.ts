@@ -47,6 +47,7 @@ const ArticleSchema = new Schema<ArticleType>(
 			{
 				type: {
 					type: String,
+					enum: ["paragraph", "heading", "image", "quote", "list"],
 					required: true,
 				},
 

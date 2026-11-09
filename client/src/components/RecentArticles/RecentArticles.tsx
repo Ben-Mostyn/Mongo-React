@@ -1,23 +1,18 @@
 import { useQuery } from "@tanstack/react-query";
 import Button from "../Button/Button";
 import "./recentArticles.css";
-import { useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import { recentArticlesMap } from "./RecentArticlesMap";
 import { fetchArticles } from "./recentArticlesUtils/fetchRecentArticles";
 
 const RecentArticles = () => {
-	const handleReadMore = () => {
-		console.log("read more clicked");
-	};
+	const navigate = useNavigate();
 
 	const { data, isLoading, isError, error } = useQuery({
 		queryKey: ["articles"],
 		queryFn: fetchArticles,
 	});
 
-	useEffect(() => {
-		console.log(data);
-	}, [data]);
 	if (isLoading) {
 		return <p>Loading content</p>;
 	}
@@ -39,11 +34,11 @@ const RecentArticles = () => {
 				<h2>Recent Articles</h2>
 				<Button
 					text="View all articles"
-					onClick={handleReadMore}
+					onClick={() => console.log("view all not implemented yet")}
 					className="viewAllArticlesBtn"
 				/>
 			</section>
-			{recentArticlesMap(data, handleReadMore)}
+			{recentArticlesMap(data, navigate)}
 		</div>
 	);
 };

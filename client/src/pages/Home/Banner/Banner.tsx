@@ -1,5 +1,4 @@
 import "./banner.css";
-import Button from "../../../components/Button/Button";
 
 const Banner = () => {
 	const handleClick = () => {
@@ -21,11 +20,9 @@ const Banner = () => {
 					</p>
 				</div>
 				<div className="bannerButtonContainer">
-					<Button
-						text="Browse Articles"
-						onClick={handleClick}
-						className="bannerBtn"
-					/>
+					<a href="/articles" className="bannerBtn">
+						Browse Articles
+					</a>
 				</div>
 			</div>
 			<div className="bannerImages">

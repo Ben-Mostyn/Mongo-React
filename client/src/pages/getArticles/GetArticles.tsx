@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import "./getArticles.css";
 
 const url = "http://localhost:5001";
 
@@ -62,26 +63,69 @@ const fetchArticles = async (): Promise<Article[]> => {
 export const GetArticles = () => {
 	const [articles, setArticles] = useState<Article[]>([]);
 
-	const handleClick = async () => {
-		const result = await fetchArticles();
+	useEffect(() => {
+		const fetchArticlesWrapper = async () => {
+			const result = await fetchArticles();
+			setArticles(result);
+		};
 
-		console.log(result);
+		fetchArticlesWrapper();
+	}, []);
 
-		setArticles(result);
-	};
+	return (
+		<section className="articlesSection">
+			<div className="articlesSectionHeader">
+				<h2>Latest Articles</h2>
+				<p>News, reviews and opinions from the world of gaming.</p>
+			</div>
 
-	return articles?.length ? (
-		<div>
-			{articles.map((article) => (
-				<p key={article.title}>{article.title}</p>
-			))}
-		</div>
-	) : (
-		<div>
-			<button type="button" onClick={handleClick}>
-				Fetch Articles
-			</button>
-			<h2>No articles</h2>
-		</div>
+			{articles.length > 0 ? (
+				<div className="articlesGrid">
+					{articles.map((article) => (
+						<article className="articleCard" key={article.slug}>
+							{article.coverImage?.url && (
+								<div className="articleCardImage">
+									<img
+										src={article.coverImage.url}
+										alt={article.coverImage.alt || article.title}
+										loading="lazy"
+									/>
+								</div>
+							)}
+
+							<div className="articleCardBody">
+								{article.publishedAt && (
+									<time className="articleCardDate">
+										{new Date(article.publishedAt).toLocaleDateString("en-GB", {
+											day: "numeric",
+											month: "short",
+											year: "numeric",
+										})}
+									</time>
+								)}
+
+								<h3 className="articleCardTitle">{article.title}</h3>
+
+								{article.excerpt && (
+									<p className="articleCardExcerpt">{article.excerpt}</p>
+								)}
+
+								<a
+									href={`/articles/${article.slug}`}
+									className="articleCardLink"
+								>
+									Read Article <span aria-hidden="true">→</span>
+								</a>
+							</div>
+						</article>
+					))}
+				</div>
+			) : (
+				<div className="articlesEmpty">
+					<h3>No articles available</h3>
+					<p>Check back soon for new content.</p>
+				</div>
+			)}
+		</section>
 	);
 };

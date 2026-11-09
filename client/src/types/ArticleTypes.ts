@@ -6,13 +6,13 @@ type COVER_IMAGE = {
 };
 
 type IMAGE = {
-	url?: string | null;
-	alt?: string | null;
+	url: string;
+	alt: string;
 	caption?: string | null;
 };
 
 export interface ArticleContentType {
-	type: string | null;
+	type: string;
 	text?: string | null;
 	level?: number | null;
 	url?: string | null;

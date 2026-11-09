@@ -15,7 +15,10 @@
 		 "check": "biome check .",
     	"check:fix": "biome check --write .",
     	"format": "biome format --write .",
-   	 	"lint": "biome lint ."
+   	 	"lint": "biome lint .",
+        "start:k3s": "wsl -d Ubuntu -u root -- systemctl start docker k3s",
+        "stop:k3s": "wsl -d Ubuntu -u root -- systemctl stop k3s docker.service docker.socket && wsl --shutdown",
+        "status:k3s": "wsl -d Ubuntu -- systemctl status k3s"
 	},
 	"keywords": [],
 	"author": "",

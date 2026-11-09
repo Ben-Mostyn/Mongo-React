@@ -1,0 +1,362 @@
+/* =========================
+   ARTICLE CONTAINER
+========================= */
+
+.displayArticle {
+	width: 100%;
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 48px 32px 80px;
+	box-sizing: border-box;
+}
+
+/* =========================
+   ARTICLE HEADER
+========================= */
+
+.displayArticleHeader {
+	max-width: 800px;
+	margin: 0 auto 36px;
+	text-align: center;
+}
+
+.displayArticleGenre {
+	display: inline-block;
+	margin-bottom: 16px;
+	color: #c52b42;
+	font-family: "Roboto", sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+}
+
+.displayArticleTitle {
+	margin: 0 0 20px;
+	color: #181818;
+	font-family: "League Spartan", sans-serif;
+	font-size: clamp(34px, 4.5vw, 58px);
+	font-weight: 700;
+	line-height: 1.12;
+	letter-spacing: -1px;
+	overflow-wrap: break-word;
+}
+
+.displayArticleExcerpt {
+	max-width: 680px;
+	margin: 0 auto 24px;
+	color: #666;
+	font-family: "Roboto", sans-serif;
+	font-size: 18px;
+	line-height: 1.7;
+}
+
+.displayArticleMeta {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+	flex-wrap: wrap;
+	color: #777;
+	font-family: "Roboto", sans-serif;
+	font-size: 13px;
+}
+
+.displayArticleMeta span {
+	font-weight: 600;
+	color: #333;
+}
+
+/* =========================
+   COVER IMAGE
+========================= */
+
+.displayArticleCover {
+	width: 100%;
+	margin: 0 auto 48px;
+	overflow: hidden;
+	border-radius: 6px;
+}
+
+.displayArticleCover img {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-height: 550px;
+	object-fit: cover;
+}
+
+/* =========================
+   ARTICLE CONTENT
+========================= */
+
+.displayArticleContent {
+	width: 100%;
+	max-width: 760px;
+	margin: 0 auto;
+	color: #292929;
+	font-family: "Roboto", sans-serif;
+	font-size: 17px;
+	line-height: 1.85;
+	overflow-wrap: break-word;
+}
+
+/* =========================
+   PARAGRAPHS
+========================= */
+
+.articleParagraph {
+	margin: 0 0 24px;
+	line-height: 1.85;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+.articleHeading {
+	color: #1b1b1b;
+	font-family: "League Spartan", sans-serif;
+	font-weight: 700;
+	line-height: 1.25;
+	margin: 40px 0 16px;
+}
+
+.displayArticleContent h2 {
+	font-size: 32px;
+}
+
+.displayArticleContent h3 {
+	font-size: 26px;
+}
+
+.displayArticleContent h4 {
+	font-size: 22px;
+}
+
+.displayArticleContent h5 {
+	font-size: 19px;
+}
+
+.displayArticleContent h6 {
+	font-size: 17px;
+}
+
+/* =========================
+   IMAGES / CAROUSELS
+========================= */
+
+.articleImages {
+	width: 100%;
+	margin: 36px 0;
+}
+
+.articleImages img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	border-radius: 5px;
+}
+
+/* =========================
+   QUOTES
+========================= */
+
+.articleQuote {
+	margin: 36px 0;
+	padding: 24px 28px;
+
+	background-color: #f6f3ff;
+	border-left: 4px solid #5d3fd3;
+	border-radius: 0 5px 5px 0;
+}
+
+.articleQuote p {
+	margin: 0;
+	color: #333;
+	font-family: "Roboto", sans-serif;
+	font-size: 19px;
+	font-style: italic;
+	line-height: 1.7;
+}
+
+.articleQuoteSource {
+	margin-top: 14px;
+	color: #5d3fd3;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 700;
+}
+
+/* =========================
+   LISTS
+========================= */
+
+.articleList {
+	margin: 0 0 28px;
+	padding-left: 28px;
+	list-style-type: disc;
+}
+
+.articleList li {
+	margin-bottom: 10px;
+	padding-left: 6px;
+	line-height: 1.7;
+}
+
+.articleList li::marker {
+	color: #5d3fd3;
+}
+
+/* =========================
+   ARTICLE FOOTER / TAGS
+========================= */
+
+.displayArticleFooter {
+	max-width: 760px;
+	margin: 48px auto 0;
+	padding-top: 24px;
+	border-top: 1px solid #e5e5e5;
+}
+
+.displayArticleTags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.articleTag {
+	display: inline-block;
+	padding: 7px 12px;
+
+	background-color: #f1f1f1;
+	color: #555;
+	border-radius: 4px;
+
+	font-family: "Roboto", sans-serif;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+	.displayArticle {
+		padding: 36px 24px 60px;
+	}
+
+	.displayArticleHeader {
+		margin-bottom: 28px;
+	}
+
+	.displayArticleCover {
+		margin-bottom: 36px;
+	}
+
+	.displayArticleContent {
+		font-size: 16px;
+	}
+
+	.displayArticleContent h2 {
+		font-size: 28px;
+	}
+
+	.displayArticleContent h3 {
+		font-size: 24px;
+	}
+
+	.articleQuote p {
+		font-size: 17px;
+	}
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+	.displayArticle {
+		padding: 24px 16px 48px;
+	}
+
+	.displayArticleHeader {
+		text-align: left;
+		margin-bottom: 24px;
+	}
+
+	.displayArticleGenre {
+		font-size: 11px;
+		margin-bottom: 12px;
+	}
+
+	.displayArticleTitle {
+		font-size: clamp(30px, 8vw, 38px);
+		letter-spacing: -0.5px;
+		margin-bottom: 14px;
+	}
+
+	.displayArticleExcerpt {
+		font-size: 15px;
+		line-height: 1.6;
+		margin-bottom: 18px;
+	}
+
+	.displayArticleMeta {
+		justify-content: flex-start;
+		gap: 10px;
+		font-size: 12px;
+	}
+
+	.displayArticleCover {
+		margin-bottom: 30px;
+		border-radius: 4px;
+	}
+
+	.displayArticleContent {
+		font-size: 15px;
+		line-height: 1.8;
+	}
+
+	.articleParagraph {
+		margin-bottom: 20px;
+	}
+
+	.articleHeading {
+		margin: 30px 0 12px;
+	}
+
+	.displayArticleContent h2 {
+		font-size: 26px;
+	}
+
+	.displayArticleContent h3 {
+		font-size: 22px;
+	}
+
+	.displayArticleContent h4 {
+		font-size: 19px;
+	}
+
+	.articleImages {
+		margin: 24px 0;
+	}
+
+	.articleQuote {
+		margin: 28px 0;
+		padding: 18px 20px;
+	}
+
+	.articleQuote p {
+		font-size: 16px;
+	}
+
+	.articleList {
+		padding-left: 22px;
+	}
+
+	.displayArticleFooter {
+		margin-top: 36px;
+	}
+}

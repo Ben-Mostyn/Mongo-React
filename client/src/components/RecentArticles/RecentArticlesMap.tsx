@@ -1,10 +1,11 @@
+import type { NavigateFunction } from "react-router";
 import type { ArticleType } from "../../types/ArticleTypes";
 import Button from "../Button/Button";
 import "./recentArticles.css";
 
 export const recentArticlesMap = (
 	data: ArticleType[],
-	handleClick: React.MouseEventHandler<HTMLButtonElement>,
+	navigate: NavigateFunction,
 ) => {
 	if (!data?.length) {
 		return <h3>No recent articles exist</h3>;
@@ -34,7 +35,7 @@ export const recentArticlesMap = (
 
 						<Button
 							text="Read more"
-							onClick={handleClick}
+							onClick={() => navigate(`/articles/${article.slug}`)}
 							className="readMoreBtn"
 						/>
 					</div>

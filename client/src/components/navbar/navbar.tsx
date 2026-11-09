@@ -5,7 +5,9 @@ const Navbar = () => {
 		<nav>
 			<div className="nav">
 				<h1>
-					The <span>XP</span> Grind
+					<a href="/">
+						The <span>XP</span> Grind
+					</a>
 				</h1>
 				<ul>
 					<a href="/">

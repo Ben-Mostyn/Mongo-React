@@ -1,0 +1,230 @@
+/* =========================
+   ARTICLES SECTION
+========================= */
+
+.articlesSection {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 48px 24px 80px;
+	box-sizing: border-box;
+}
+
+.articlesSectionHeader {
+	margin-bottom: 32px;
+}
+
+.articlesSectionHeader h2 {
+	margin: 0 0 10px;
+	font-family: "League Spartan", sans-serif;
+	font-size: clamp(28px, 3vw, 38px);
+	font-weight: 700;
+	color: #1b1b1b;
+}
+
+.articlesSectionHeader p {
+	margin: 0;
+	font-family: "Roboto", sans-serif;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #777;
+}
+
+/* =========================
+   ARTICLE GRID
+========================= */
+
+.articlesGrid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 28px;
+}
+
+/* =========================
+   ARTICLE CARD
+========================= */
+
+.articleCard {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	overflow: hidden;
+
+	background-color: #fff;
+	border: 1px solid #e8e8e8;
+	border-radius: 6px;
+
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+.articleCard:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Cover image */
+
+.articleCardImage {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	background-color: #f1f1f1;
+}
+
+.articleCardImage img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.3s ease;
+}
+
+.articleCard:hover .articleCardImage img {
+	transform: scale(1.04);
+}
+
+/* Card content */
+
+.articleCardBody {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	gap: 12px;
+	padding: 22px;
+}
+
+.articleCardDate {
+	color: #c52b42;
+	font-family: "Roboto", sans-serif;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+
+.articleCardTitle {
+	margin: 0;
+	color: #1b1b1b;
+	font-family: "League Spartan", sans-serif;
+	font-size: 23px;
+	font-weight: 700;
+	line-height: 1.25;
+
+	overflow-wrap: break-word;
+}
+
+.articleCardExcerpt {
+	margin: 0;
+	color: #666;
+	font-family: "Roboto", sans-serif;
+	font-size: 13px;
+	line-height: 1.7;
+
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 3;
+	line-clamp: 3;
+	overflow: hidden;
+}
+
+/* Read article link */
+
+.articleCardLink {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	align-self: flex-start;
+	margin-top: auto;
+	padding-top: 12px;
+
+	color: #5d3fd3;
+	font-family: "Roboto", sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.articleCardLink span {
+	font-size: 18px;
+	transition: transform 0.2s ease;
+}
+
+.articleCardLink:hover span {
+	transform: translateX(4px);
+}
+
+.articleCardLink:hover {
+	color: #4930ac;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.articlesEmpty {
+	padding: 60px 20px;
+	text-align: center;
+	background-color: #f8f8f8;
+	border-radius: 6px;
+}
+
+.articlesEmpty h3 {
+	margin: 0 0 8px;
+	font-family: "League Spartan", sans-serif;
+	font-size: 24px;
+}
+
+.articlesEmpty p {
+	margin: 0;
+	font-family: "Roboto", sans-serif;
+	color: #777;
+	font-size: 14px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+	.articlesSection {
+		padding: 36px 20px 60px;
+	}
+
+	.articlesGrid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 20px;
+	}
+
+	.articleCardBody {
+		padding: 18px;
+	}
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+	.articlesSection {
+		padding: 28px 16px 48px;
+	}
+
+	.articlesSectionHeader {
+		margin-bottom: 24px;
+	}
+
+	.articlesGrid {
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+
+	.articleCardTitle {
+		font-size: 22px;
+	}
+
+	.articleCardBody {
+		padding: 18px;
+	}
+}
